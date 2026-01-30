@@ -1,0 +1,47 @@
+Shape: (1000, 12)
+
+Missing %:
+StudentID                    4.0
+Name                         3.4
+Gender                       4.8
+AttendanceRate               4.0
+StudyHoursPerWeek            5.0
+PreviousGrade                3.3
+ExtracurricularActivities    4.3
+ParentalSupport              2.2
+FinalGrade                   4.0
+Study Hours                  2.4
+Attendance (%)               4.1
+Online Classes Taken         2.5
+dtype: float64
+
+Top Correlations:
+                           StudentID  AttendanceRate  StudyHoursPerWeek  \
+StudentID                   1.000000        0.060517          -0.007896   
+AttendanceRate              0.060517        1.000000           0.019885   
+StudyHoursPerWeek          -0.007896        0.019885           1.000000   
+PreviousGrade              -0.028629        0.035977          -0.011211   
+ExtracurricularActivities  -0.038011       -0.018581           0.031407   
+FinalGrade                  0.078321       -0.014768           0.036394   
+Study Hours                 0.042252       -0.022702          -0.023075   
+Attendance (%)             -0.012703        0.024956           0.062204   
+
+                           PreviousGrade  ExtracurricularActivities  \
+StudentID                      -0.028629                  -0.038011   
+AttendanceRate                  0.035977                  -0.018581   
+StudyHoursPerWeek              -0.011211                   0.031407   
+PreviousGrade                   1.000000                   0.062759   
+ExtracurricularActivities       0.062759                   1.000000   
+FinalGrade                      0.003982                  -0.026133   
+Study Hours                    -0.038806                  -0.046069   
+Attendance (%)                  0.055131                  -0.002256   
+
+                           FinalGrade  Study Hours  Attendance (%)  
+StudentID                    0.078321     0.042252       -0.012703  
+AttendanceRate              -0.014768    -0.022702        0.024956  
+StudyHoursPerWeek            0.036394    -0.023075        0.062204  
+PreviousGrade                0.003982    -0.038806        0.055131  
+ExtracurricularActivities   -0.026133    -0.046069       -0.002256  
+FinalGrade                   1.000000     0.036259        0.041348  
+Study Hours                  0.036259     1.000000       -0.121747  
+Attendance (%)               0.041348    -0.121747        1.000000  

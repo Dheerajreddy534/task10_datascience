@@ -1,0 +1,28 @@
+Shape: (4548, 7)
+
+Missing %:
+Avg. Area Income      0.0
+House Age             0.0
+Number of Rooms       0.0
+Number of Bedrooms    0.0
+Area Population       0.0
+Price                 0.0
+Address               0.0
+dtype: float64
+
+Top Correlations:
+                    Avg. Area Income  House Age  Number of Rooms  \
+Avg. Area Income            1.000000  -0.010789        -0.007445   
+House Age                  -0.010789   1.000000         0.002191   
+Number of Rooms            -0.007445   0.002191         1.000000   
+Number of Bedrooms          0.024248   0.018324         0.465830   
+Area Population            -0.005488  -0.014545        -0.004438   
+Price                       0.640669   0.449635         0.341068   
+
+                    Number of Bedrooms  Area Population     Price  
+Avg. Area Income              0.024248        -0.005488  0.640669  
+House Age                     0.018324        -0.014545  0.449635  
+Number of Rooms               0.465830        -0.004438  0.341068  
+Number of Bedrooms            1.000000        -0.018148  0.181450  
+Area Population              -0.018148         1.000000  0.411698  
+Price                         0.181450         0.411698  1.000000  

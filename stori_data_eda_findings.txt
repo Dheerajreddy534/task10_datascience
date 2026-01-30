@@ -1,0 +1,237 @@
+Shape: (8950, 22)
+
+Missing %:
+Unnamed: 0                          0.000000
+cust_id                             0.000000
+activated_date                      0.145251
+last_payment_date                   0.100559
+balance                             0.022346
+balance_frequency                   0.000000
+purchases                           0.000000
+oneoff_purchases                    0.000000
+installments_purchases              0.000000
+cash_advance                        1.251397
+purchases_frequency                 0.000000
+oneoff_purchases_frequency          0.000000
+purchases_installments_frequency    0.000000
+cash_advance_frequency              0.000000
+cash_advance_trx                    0.000000
+purchases_trx                       0.000000
+credit_limit                        0.011173
+payments                            0.000000
+minimum_payments                    3.586592
+prc_full_payment                    0.000000
+tenure                              0.000000
+fraud                               0.000000
+dtype: float64
+
+Top Correlations:
+                                  Unnamed: 0   balance  balance_frequency  \
+Unnamed: 0                          1.000000 -0.247652          -0.121157   
+balance                            -0.247652  1.000000           0.403502   
+balance_frequency                  -0.121157  0.403502           1.000000   
+purchases                          -0.152066  0.095882           0.184972   
+oneoff_purchases                   -0.174744  0.124067           0.149539   
+installments_purchases             -0.060423  0.009601           0.161057   
+cash_advance                       -0.068639  0.556991           0.101873   
+purchases_frequency                -0.021153 -0.108854           0.222217   
+oneoff_purchases_frequency         -0.170594  0.081536           0.199187   
+purchases_installments_frequency    0.026535 -0.096385           0.180675   
+cash_advance_frequency             -0.021771  0.497062           0.186646   
+cash_advance_trx                   -0.020236  0.500908           0.175467   
+purchases_trx                      -0.109955  0.057280           0.248062   
+credit_limit                       -0.362928  0.488582           0.107994   
+payments                           -0.205751  0.350591           0.133318   
+minimum_payments                   -0.197163  0.834240           0.349472   
+prc_full_payment                    0.060594 -0.420017          -0.183459   
+tenure                                   NaN       NaN                NaN   
+fraud                                    NaN       NaN                NaN   
+
+                                  purchases  oneoff_purchases  \
+Unnamed: 0                        -0.152066         -0.174744   
+balance                            0.095882          0.124067   
+balance_frequency                  0.184972          0.149539   
+purchases                          1.000000          0.830603   
+oneoff_purchases                   0.830603          1.000000   
+installments_purchases             0.706135          0.286764   
+cash_advance                      -0.177875         -0.118032   
+purchases_frequency                0.631891          0.408137   
+oneoff_purchases_frequency         0.683525          0.821933   
+purchases_installments_frequency   0.488919          0.152872   
+cash_advance_frequency            -0.207612         -0.127137   
+cash_advance_trx                  -0.190023         -0.117956   
+purchases_trx                      0.808546          0.622341   
+credit_limit                       0.330425          0.321486   
+payments                           0.501153          0.422124   
+minimum_payments                   0.077993          0.050984   
+prc_full_payment                   0.212936          0.091038   
+tenure                                  NaN               NaN   
+fraud                                   NaN               NaN   
+
+                                  installments_purchases  cash_advance  \
+Unnamed: 0                                     -0.060423     -0.068639   
+balance                                         0.009601      0.556991   
+balance_frequency                               0.161057      0.101873   
+purchases                                       0.706135     -0.177875   
+oneoff_purchases                                0.286764     -0.118032   
+installments_purchases                          1.000000     -0.185997   
+cash_advance                                   -0.185997      1.000000   
+purchases_frequency                             0.688315     -0.320877   
+oneoff_purchases_frequency                      0.249382     -0.136120   
+purchases_installments_frequency                0.780193     -0.265309   
+cash_advance_frequency                         -0.220042      0.769703   
+cash_advance_trx                               -0.200208      0.801333   
+purchases_trx                                   0.725475     -0.204607   
+credit_limit                                    0.191934      0.257973   
+payments                                        0.324137      0.330561   
+minimum_payments                                0.057253      0.435878   
+prc_full_payment                                0.254259     -0.228672   
+tenure                                               NaN           NaN   
+fraud                                                NaN           NaN   
+
+                                  purchases_frequency  \
+Unnamed: 0                                  -0.021153   
+balance                                     -0.108854   
+balance_frequency                            0.222217   
+purchases                                    0.631891   
+oneoff_purchases                             0.408137   
+installments_purchases                       0.688315   
+cash_advance                                -0.320877   
+purchases_frequency                          1.000000   
+oneoff_purchases_frequency                   0.499498   
+purchases_installments_frequency             0.862934   
+cash_advance_frequency                      -0.336823   
+cash_advance_trx                            -0.315382   
+purchases_trx                                0.795194   
+credit_limit                                 0.118205   
+payments                                     0.163930   
+minimum_payments                            -0.049923   
+prc_full_payment                             0.316356   
+tenure                                            NaN   
+fraud                                             NaN   
+
+                                  oneoff_purchases_frequency  \
+Unnamed: 0                                         -0.170594   
+balance                                             0.081536   
+balance_frequency                                   0.199187   
+purchases                                           0.683525   
+oneoff_purchases                                    0.821933   
+installments_purchases                              0.249382   
+cash_advance                                       -0.136120   
+purchases_frequency                                 0.499498   
+oneoff_purchases_frequency                          1.000000   
+purchases_installments_frequency                    0.143475   
+cash_advance_frequency                             -0.121845   
+cash_advance_trx                                   -0.118664   
+purchases_trx                                       0.650300   
+credit_limit                                        0.293019   
+payments                                            0.336919   
+minimum_payments                                    0.013614   
+prc_full_payment                                    0.123273   
+tenure                                                   NaN   
+fraud                                                    NaN   
+
+                                  purchases_installments_frequency  \
+Unnamed: 0                                                0.026535   
+balance                                                  -0.096385   
+balance_frequency                                         0.180675   
+purchases                                                 0.488919   
+oneoff_purchases                                          0.152872   
+installments_purchases                                    0.780193   
+cash_advance                                             -0.265309   
+purchases_frequency                                       0.862934   
+oneoff_purchases_frequency                                0.143475   
+purchases_installments_frequency                          1.000000   
+cash_advance_frequency                                   -0.285161   
+cash_advance_trx                                         -0.264110   
+purchases_trx                                             0.700146   
+credit_limit                                              0.057755   
+payments                                                  0.120975   
+minimum_payments                                         -0.021361   
+prc_full_payment                                          0.266671   
+tenure                                                         NaN   
+fraud                                                          NaN   
+
+                                  cash_advance_frequency  cash_advance_trx  \
+Unnamed: 0                                     -0.021771         -0.020236   
+balance                                         0.497062          0.500908   
+balance_frequency                               0.186646          0.175467   
+purchases                                      -0.207612         -0.190023   
+oneoff_purchases                               -0.127137         -0.117956   
+installments_purchases                         -0.220042         -0.200208   
+cash_advance                                    0.769703          0.801333   
+purchases_frequency                            -0.336823         -0.315382   
+oneoff_purchases_frequency                     -0.121845         -0.118664   
+purchases_installments_frequency               -0.285161         -0.264110   
+cash_advance_frequency                          1.000000          0.930204   
+cash_advance_trx                                0.930204          1.000000   
+purchases_trx                                  -0.217631         -0.197190   
+credit_limit                                    0.128309          0.142804   
+payments                                        0.213939          0.234369   
+minimum_payments                                0.376525          0.408292   
+prc_full_payment                               -0.268737         -0.254650   
+tenure                                               NaN               NaN   
+fraud                                                NaN               NaN   
+
+                                  purchases_trx  credit_limit  payments  \
+Unnamed: 0                            -0.109955     -0.362928 -0.205751   
+balance                                0.057280      0.488582  0.350591   
+balance_frequency                      0.248062      0.107994  0.133318   
+purchases                              0.808546      0.330425  0.501153   
+oneoff_purchases                       0.622341      0.321486  0.422124   
+installments_purchases                 0.725475      0.191934  0.324137   
+cash_advance                          -0.204607      0.257973  0.330561   
+purchases_frequency                    0.795194      0.118205  0.163930   
+oneoff_purchases_frequency             0.650300      0.293019  0.336919   
+purchases_installments_frequency       0.700146      0.057755  0.120975   
+cash_advance_frequency                -0.217631      0.128309  0.213939   
+cash_advance_trx                      -0.197190      0.142804  0.234369   
+purchases_trx                          1.000000      0.251127  0.363262   
+credit_limit                           0.251127      1.000000  0.438972   
+payments                               0.363262      0.438972  1.000000   
+minimum_payments                       0.064846      0.324559  0.308160   
+prc_full_payment                       0.211653      0.030299  0.146739   
+tenure                                      NaN           NaN       NaN   
+fraud                                       NaN           NaN       NaN   
+
+                                  minimum_payments  prc_full_payment  tenure  \
+Unnamed: 0                               -0.197163          0.060594     NaN   
+balance                                   0.834240         -0.420017     NaN   
+balance_frequency                         0.349472         -0.183459     NaN   
+purchases                                 0.077993          0.212936     NaN   
+oneoff_purchases                          0.050984          0.091038     NaN   
+installments_purchases                    0.057253          0.254259     NaN   
+cash_advance                              0.435878         -0.228672     NaN   
+purchases_frequency                      -0.049923          0.316356     NaN   
+oneoff_purchases_frequency                0.013614          0.123273     NaN   
+purchases_installments_frequency         -0.021361          0.266671     NaN   
+cash_advance_frequency                    0.376525         -0.268737     NaN   
+cash_advance_trx                          0.408292         -0.254650     NaN   
+purchases_trx                             0.064846          0.211653     NaN   
+credit_limit                              0.324559          0.030299     NaN   
+payments                                  0.308160          0.146739     NaN   
+minimum_payments                          1.000000         -0.383046     NaN   
+prc_full_payment                         -0.383046          1.000000     NaN   
+tenure                                         NaN               NaN     NaN   
+fraud                                          NaN               NaN     NaN   
+
+                                  fraud  
+Unnamed: 0                          NaN  
+balance                             NaN  
+balance_frequency                   NaN  
+purchases                           NaN  
+oneoff_purchases                    NaN  
+installments_purchases              NaN  
+cash_advance                        NaN  
+purchases_frequency                 NaN  
+oneoff_purchases_frequency          NaN  
+purchases_installments_frequency    NaN  
+cash_advance_frequency              NaN  
+cash_advance_trx                    NaN  
+purchases_trx                       NaN  
+credit_limit                        NaN  
+payments                            NaN  
+minimum_payments                    NaN  
+prc_full_payment                    NaN  
+tenure                              NaN  
+fraud                               NaN  
